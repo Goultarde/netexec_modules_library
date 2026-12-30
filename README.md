@@ -4,5 +4,5 @@
 
 ```bash
 git clone https://github.com/Goultarde/netexec_modules_library
-cp -r netexec_modules_library/* ~/.nxc/modules
+cp netexec_modules_library/*.py ~/.nxc/modules
 ```
